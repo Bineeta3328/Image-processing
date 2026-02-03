@@ -1,0 +1,30 @@
+# Image Tagging & Object Recognition System (OpenCV + MobileNetV2)
+
+A real-time camera application that lets you:
+1) Capture an object image  
+2) Save a **Tag + Description**  
+3) Later show the object again and **recognize it automatically** using deep-learning embeddings.
+
+This project uses:
+- **OpenCV** for camera + UI overlay
+- **MobileNetV2 (pretrained)** as a **feature extractor**
+- **Cosine similarity** to match live camera frames with saved objects
+
+## ⌨️ Controls
+
+| Key | Action |
+|-----|--------|
+| **C** | Capture frame → enter Tag → enter Description → save |
+| **R** | Recognize current object (best match only) |
+| **H** | Toggle help panel |
+| **Q** | Quit |
+
+1) Create virtual environment and initialize
+python -m venv venv
+source venv/Scripts/activate
+
+2) Install dependencies
+pip install opencv-python opencv-contrib-python numpy tensorflow scikit-learn
+
+3) Run the Project
+python main.py
